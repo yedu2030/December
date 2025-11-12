@@ -19,6 +19,7 @@ struct ContentView: View {
     var body: some View {
         NavigationView {
             List {
+            Text("6300518656")
                 ForEach(items) { item in
                     NavigationLink {
                         Text("Item at \(item.timestamp!, formatter: itemFormatter)")
@@ -40,7 +41,7 @@ struct ContentView: View {
             }
             Text("Select an item")
         }
-    }
+    }//https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.techmaticsys.com/&ved=2ahUKEwjR1YjyueyQAxWLTWcHHfN2FMgQFnoECDYQAQ&usg=AOvVaw02AwikCZKcFVnT_TBwbhk-
 
     private func addItem() {
         withAnimation {
